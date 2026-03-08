@@ -1,0 +1,4 @@
+ip,malicious,suspicious,harmless,undetected
+8.8.8.8,0,0,59,35
+1.1.1.1,0,1,60,33
+185.220.101.1,15,3,47,29
